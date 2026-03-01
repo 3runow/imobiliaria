@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- Background circle -->
+  <circle cx="32" cy="32" r="32" fill="#0d1b2a"/>
+  <!-- House body -->
+  <rect x="18" y="33" width="28" height="20" rx="2" fill="#c9a84c"/>
+  <!-- Door -->
+  <rect x="26" y="41" width="12" height="12" rx="1.5" fill="#0d1b2a"/>
+  <!-- Roof -->
+  <polygon points="32,11 9,35 55,35" fill="#c9a84c"/>
+  <!-- Roof highlight -->
+  <polygon points="32,11 9,35 15,35 32,17 49,35 55,35" fill="#e0c068" opacity="0.35"/>
+</svg>
